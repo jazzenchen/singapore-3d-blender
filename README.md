@@ -4,6 +4,10 @@
 
 > Open-source 3D scene of Singapore Marina Bay built from scratch in Blender 5.2 LTS (Cycles) using a **Gemini 4 Neon Swarm**, featuring a 24-second Day-to-Night FPV camera rig, Gardens by the Bay, Marina Bay Sands, fireworks & Spectra water-laser show, animated traffic/boats, and headless GPU rendering scripts.
 
+![Singapore Marina Bay Sands & Fireworks](docs/preview_mbs_fireworks.jpg)
+
+![Singapore Helix Bridge Night FPV](docs/preview_fpv_helix_bridge.jpg)
+
 ---
 
 ## 场景亮点
@@ -74,7 +78,33 @@ blender --background singapore_marina_bay.blend --python restore_assets.py
 - **代码脚本**（`render_colab.py`、`restore_assets.py`）：[MIT License](./LICENSE)
 - **3D 场景模型**（`singapore_marina_bay.blend`）：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh-hans)（允许商用、修改与二次创作，需保留原作者署名）
 
-### 第三方开源资产署名
+### 第三方开源资产署名与免责说明
 
 - 天空 HDRI（`HDRI_Singapore_BlueHour`、`HDRI_Singapore_Daylight`）：来自 [Poly Haven](https://polyhaven.com/)（CC0 公有领域）。
 - 外围城市建筑轮廓数据：Map data © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors（ODbL）。
+- 热带行道树坐标参考数据：Contains information from NParks `Trees.sg` accessed via [data.gov.sg](https://data.gov.sg/)（Singapore Open Data Licence）。
+- **现实地标免责提示**：CC BY 4.0 许可覆盖本作者原创的 3D 网格与材质代码本身；若用于商业广告、游戏或影视发行且涉及现实世界建筑外观、城市地标或第三方商标权，请使用者自行向对应权利人获取许可。
+
+---
+
+## AI 蜂群 3D 造城开源三部曲
+
+本项目属于 **Gemini 4 Neon 蜂群 3D 造城系列**，全部三座城市纯净版均已开源，欢迎 Star 收藏：
+
+- 🏙️ **上海陆家嘴 + 外滩**：[jazzenchen/shanghai-3d-blender](https://github.com/jazzenchen/shanghai-3d-blender)
+- 🎆 **新加坡滨海湾烟花灯光秀（本仓库）**：[jazzenchen/singapore-3d-blender](https://github.com/jazzenchen/singapore-3d-blender)
+- 🏮 **上海豫园元宵灯会**：[jazzenchen/yuyuan-lantern-festival-3d](https://github.com/jazzenchen/yuyuan-lantern-festival-3d)
+
+---
+
+## 想学会从零造出你自己的 3D 城市与 3D 烟花秀？
+
+本仓库开源的是**最终成品 `.blend` 场景与一键渲染脚本**，供大家免费打开研究、拆解节点与直接出片。
+
+如果你希望复刻背后整套 **Gemini 4 Neon 蜂群造城管线**——涵盖异形曲面地标建模、纯 Geometry Nodes 零缓存 3D 烟花、俯视手绘 FPV 零穿模运镜、无本地显卡按小时租卡与 16-bit EXR 一底多洗、UE 5.8.4 跨引擎光追及 3D+V2V 手术级合成，欢迎查看配套的**模块化实战教程 + 3 套开箱即用 Agent Skill**：
+
+👉 **关注作者 & 获取完整教程 / Skill 套装**：
+- **X (Twitter)**：[@Jazzen_Chen](https://x.com/Jazzen_Chen)
+- **小红书**：`【填入你的小红书号 / 主页链接】`（主页店铺可直接获取完整教程与 Skill）
+- **抖音**：`【填入你的抖音号】`
+- **完整深度复盘长文**：`【发布后填入长文链接】`
